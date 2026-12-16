@@ -3,9 +3,9 @@
  * @author armin33980-proga(Armin)
  * @brief A lightweight, high-level wrapper for SDL3 to simplify window and renderer management.
  * @version 0.1.0
- * @date 2026-12-15
+ * @date 2026-12-16
  * 
- * @copyright Copyright (c) 2026
+ * @copyright Copyright (c) 2026 Armin
  * 
  * This library is designed to provide a more intuitive interface for SDL3,
  * focusing on the RAII pattern and ease of use to facilitate rapid prototyping of SDL3-related tasks.
