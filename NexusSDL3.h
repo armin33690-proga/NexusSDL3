@@ -34,7 +34,6 @@ class NexusSDL3
         return true;
     }
     
-    //For convenience when writing boolean parameters, I used the names 'tf' and 't' stands for 'true', and 'f' stands for 'false'.
     SDL_Window* Create_Window(const char* TITLE , int width , int height , bool enable_OpenGL, bool fullscrean, bool resizable)
     {
         SDL_PropertiesID props = SDL_CreateProperties();
