@@ -2,7 +2,7 @@
  * @file NexusSDL3.h
  * @author armin33980-proga(Armin)
  * @brief A lightweight, high-level wrapper for SDL3 to simplify window and renderer management.
- * @version 0.1.0
+ * @version v0.1.0Alpha
  * @date 2026-12-16
  * 
  * @copyright Copyright (c) 2026 Armin
